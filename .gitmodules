@@ -1,0 +1,3 @@
+[submodule "readme-submodule"]
+	path = readme-submodule
+	url = https://github.com/Adminrealagi/readme-demo.git
